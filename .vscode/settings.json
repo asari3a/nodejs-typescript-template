@@ -35,6 +35,7 @@
     "editor.formatOnSave": true,
     "editor.defaultFormatter": "oxc.oxc-vscode"
   },
+  "js/ts.suggest.autoImports": true,
   "js/ts.experimental.useTsgo": true,
   "js/ts.tsdk.path": "./node_modules/typescript/lib"
 }
