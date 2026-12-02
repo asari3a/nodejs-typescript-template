@@ -28,6 +28,7 @@ export class AuthStack extends Stack {
           authorizationCodeGrant: true,
         },
         scopes: [OAuthScope.OPENID, OAuthScope.EMAIL, OAuthScope.PROFILE],
+        callbackUrls: ['http://localhost:5173/callback'],
       },
     });
   }

@@ -44,7 +44,7 @@ root.render(
       redirect_uri={`${window.location.origin}/callback`}
       response_type="code"
       scope="openid email profile"
-      onSigninCallback={() => window.location.replace('/')}
+      onSigninCallback={() => window.location.replace('/auth-test')}
     >
       <AppRouter />
     </AuthProvider>
