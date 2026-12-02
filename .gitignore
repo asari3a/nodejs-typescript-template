@@ -3,3 +3,7 @@ dist/
 dist-*/
 cdk.out/
 .DS_Store
+
+# 環境変数
+.env*
+!.env.*.template

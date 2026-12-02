@@ -36,6 +36,8 @@ catalog:
   tailwindcss: 4.3.5
   '@tanstack/react-router': 1.170.46
   '@tanstack/router-plugin': 1.169.0
+  oidc-client-ts: 3.5.0
+  react-oidc-context: 3.3.1
 
 allowBuilds:
   esbuild: true

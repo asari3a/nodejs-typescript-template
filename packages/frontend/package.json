@@ -7,8 +7,10 @@
   },
   "dependencies": {
     "@tanstack/react-router": "catalog:",
+    "oidc-client-ts": "catalog:",
     "react": "catalog:",
-    "react-dom": "catalog:"
+    "react-dom": "catalog:",
+    "react-oidc-context": "catalog:"
   },
   "devDependencies": {
     "@tailwindcss/vite": "catalog:",
